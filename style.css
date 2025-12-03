@@ -1,0 +1,65 @@
+* {
+    text-align: center;
+
+}
+
+
+body {
+    background-color: aliceblue;
+}
+
+header {
+    background-color: rgb(77, 77, 236);
+    color: aliceblue;
+    padding: 10px;
+    margin: 0;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+
+
+}
+
+nav a {
+    text-decoration: none;
+    padding: 20px;
+    color: aliceblue;
+    text-align: center;
+}
+
+#Project {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Centers horizontally */
+    justify-content: center;
+    /* Centers vertically */
+    text-align: center;
+}
+
+.form-control {
+    border-radius: 5px;
+    height: 35px;
+    width: 300px;
+    margin: 5px;
+    margin: auto;
+    margin-bottom: 5px;
+
+
+}
+
+button {
+    background-color: rgb(77, 77, 236);
+    color: aliceblue;
+    height: 30px;
+    width: 300px;
+    margin-bottom: 50px;
+}
+
+
+
+footer {
+    background: rgb(77, 77, 236);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
